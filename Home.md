@@ -1,8 +1,10 @@
 | Código | Descripción                                   | Rol                | Usuario Funcional         |
 |--------|-----------------------------------------------|--------------------|---------------------------|
 | REQ-01 | Permitir a los clientes solicitar una cita    | Cliente            | Todos los clientes        |
-|        | 1.Ingresar a la plataforma de citas en línea. |                    |                           |
-|--------|-----------------------------------------------|--------------------|---------------------------|
+|        | 1.Ingresar a la plataforma de citas en línea.
+2. Seleccionar la opción "Solicitar Cita".
+ |                    |                           |
+
 | REQ-03 | Asignar automáticamente turnos de citas        | Sistema            | Sistema                   |
 | Pasos  | 1. Verificar disponibilidad de empleados y horarios.
          | 2. Asignar automáticamente un turno disponible.
