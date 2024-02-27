@@ -1,7 +1,7 @@
 | Código | Descripción                                   | Rol                | Usuario Funcional         |
 |--------|-----------------------------------------------|--------------------|---------------------------|
 | REQ-01 | Permitir a los clientes solicitar una cita     | Cliente            | Todos los clientes       |
-| Pasos  | 1. Ingresar a la plataforma de citas en línea.
+         | 1. Ingresar a la plataforma de citas en línea.
          | 2. Seleccionar la opción "Solicitar Cita".
          | 3. Elegir la sede, servicio y fecha deseada.
          | 4. Confirmar la solicitud de cita.
