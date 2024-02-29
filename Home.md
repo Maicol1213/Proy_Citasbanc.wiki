@@ -1,10 +1,10 @@
-| Historia de Usuario 1: Solicitar una Cita |
-| --- |
+| #   | Historia de Usuario 1: Solicitar una Cita |
+| --- | ------------------------------------------ |
 | **Como** | Cliente interesado en agendar una cita. |
 | **Quiero** | Utilizar la plataforma en línea para realizar el proceso de solicitud de cita de manera eficiente. |
 | **Para** | Recibir confirmación por correo electrónico. |
 
-**Criterios de Aceptación:**
+### Criterios de Aceptación:
 
 1. **Acceso a la plataforma:**
    - Como cliente, puedo acceder a la plataforma de citas en línea.
@@ -27,7 +27,7 @@
    - Incluye una nota recordatoria indicando que la cita ha sido asignada para el día/hora y se recomienda llegar 15 minutos antes.
    - Se advierte que en caso de ser llamado y no presentarse, la cita será cancelada automáticamente.
 
-**Condiciones:**
+### Condiciones:
 
 1. La plataforma debe estar disponible para los clientes las 24 horas del día.
 2. La confirmación por correo electrónico debe enviarse inmediatamente después de que el cliente confirme la solicitud de cita.
