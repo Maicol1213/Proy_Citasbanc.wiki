@@ -1,4 +1,4 @@
-| |**Historia de Usuario 1: Solicitar una Cita** |
+| **Historia de Usuario 1: Solicitar una Cita** |
 | --- |
 | **Descripción:** Como cliente interesado en agendar una cita para recibir un servicio específico, quiero utilizar la plataforma en línea para realizar el proceso de solicitud de cita de manera eficiente y recibir confirmación por correo electrónico. |
 | **Criterios de Aceptación:** |
