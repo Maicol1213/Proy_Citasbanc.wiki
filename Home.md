@@ -1,25 +1,34 @@
-| Código | Descripción                                   | Rol                | Usuario Funcional         |
-|--------|-----------------------------------------------|--------------------|---------------------------|
-| REQ-01 | Permitir a los clientes solicitar una cita.1. Ingresar a la plataforma de citas en línea. 2. Seleccionar la opción "Solicitar Cita".3. Elegir la sede, servicio y fecha deseada. 4. Confirmar la solicitud de cita. 5. Recibir confirmación por correo electrónico     | Cliente           | Todos los clientes       |
-          
+| Historia de Usuario 1: Solicitar una Cita |
+| --- |
+| **Como** | Cliente interesado en agendar una cita. |
+| **Quiero** | Utilizar la plataforma en línea para realizar el proceso de solicitud de cita de manera eficiente. |
+| **Para** | Recibir confirmación por correo electrónico. |
 
-| REQ-03 | Asignar automáticamente turnos de citas        | Sistema            | Sistema                   |
-| Pasos  | 1. Verificar disponibilidad de empleados y horarios.
-         | 2. Asignar automáticamente un turno disponible.
-         | 3. Enviar notificación al cliente con los detalles de la cita.
+**Criterios de Aceptación:**
 
-| REQ-06 | Registrar servicios proporcionados            | Empleado           | Empleados                |
-| Pasos  | 1. Iniciar sesión en la plataforma como empleado.
-         | 2. Seleccionar la opción "Registrar Servicio".
-         | 3. Ingresar detalles como cliente, servicio y duración.
-         | 4. Confirmar el registro del servicio prestado.
+1. **Acceso a la plataforma:**
+   - Como cliente, puedo acceder a la plataforma de citas en línea.
+   - Puedo navegar fácilmente hasta la sección "Solicitar Cita".
 
-| REQ-11 | Permitir a los empleados cerrar citas         | Empleado           | Empleados                |
-| Pasos  | 1. Iniciar sesión en la plataforma como empleado.
-         | 2. Ver lista de citas asignadas.
-         | 3. Seleccionar la opción "Cerrar Cita" después de atender al cliente.
-         | 4. Confirmar el cierre de la cita.
+2. **Formulario de Solicitud:**
+   - Se me presenta un formulario donde puedo ingresar mi nombre, correo electrónico y número de teléfono.
 
-| REQ-15 | Mostrar panel de control con estadísticas     | Sistema            | Administrador del Sistema |
-| Pasos  | 1. Ingresar al panel de control como administrador.
-         | 2. Visualizar estadísticas como servicios más utilizados, tiempo promedio de atención, etc.
+3. **Selección de Detalles de la Cita:**
+   - Tengo la opción de seleccionar la sede de servicio.
+   - Puedo elegir el tipo de servicio que deseo.
+   - Puedo seleccionar la fecha preferida mediante un calendario interactivo.
+
+4. **Resumen de la Solicitud:**
+   - Después de confirmar la solicitud, se muestra una pantalla de resumen con todos los detalles seleccionados.
+
+5. **Confirmación por Correo Electrónico:**
+   - Recibo automáticamente una confirmación por correo electrónico con la información completa de la cita.
+   - La confirmación indica la fecha y hora asignadas.
+   - Incluye una nota recordatoria indicando que la cita ha sido asignada para el día/hora y se recomienda llegar 15 minutos antes.
+   - Se advierte que en caso de ser llamado y no presentarse, la cita será cancelada automáticamente.
+
+**Condiciones:**
+
+1. La plataforma debe estar disponible para los clientes las 24 horas del día.
+2. La confirmación por correo electrónico debe enviarse inmediatamente después de que el cliente confirme la solicitud de cita.
+3. El mensaje de confirmación por correo electrónico debe ser claro y comprensible para el cliente.
