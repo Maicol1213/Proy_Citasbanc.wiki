@@ -1,4 +1,4 @@
-| **Historia de Usuario ** |
+| Historia de Usuario  |
 | HU-01 | Solicitar una Cita |
 | HU-02 |                    | 
 |--------|-------------|
