@@ -1,4 +1,4 @@
-Editing Proyecto Ingenieria Software 2
+Editing Proyecto Ingeniería Software 2
 |integrantes| Correo|  Rol|
 |------|---------|----------|
 |George Michael Paez Hernandez|gpaezh@ucentral.edu.co| Desarrollador|
@@ -7,6 +7,6 @@ Editing Proyecto Ingenieria Software 2
 
 | La Guía de Scrum |https://scrumguides.org/download.html | |
 |------|---------|----------|
-||https://github.com/pangulan/RepositorioGrupo2/wiki/Proyecto-Ingenieria-Software-2||
+|Proyecto Ingeniería Software 2|https://github.com/pangulan/RepositorioGrupo2/wiki/Proyecto-Ingenieria-Software-2||
 ||||
 ||||
