@@ -5,5 +5,5 @@ Editing Proyecto Ingenieria Software 2
 |Paula Andrea Angulo Landasuri|pangulol@ucentral.edu.co|Desarrollador|
 |Giovanni | vinni9@gmail.com| Asesor|
 
-| |https://scrumguides.org/download.html | |
+| La Guía de Scrum |https://scrumguides.org/download.html | |
 |------|---------|----------|
