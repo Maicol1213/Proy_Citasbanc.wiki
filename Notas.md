@@ -7,6 +7,6 @@ Editing Proyecto Ingenieria Software 2
 
 | La Guía de Scrum |https://scrumguides.org/download.html | |
 |------|---------|----------|
-||||
+||https://github.com/pangulan/RepositorioGrupo2/wiki/Proyecto-Ingenieria-Software-2||
 ||||
 ||||
