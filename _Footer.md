@@ -1,1 +1,5 @@
-|Editing Proyecto Ingenieria Software 2 |||integrantes| Correo| Rol| |------|---------|----------| |George Michael Paez Hernandez|[gpaezh@ucentral.edu.co](mailto:gpaezh@ucentral.edu.co)| Desarrollador| |Paula Andrea Angulo Landasuri|[pangulol@ucentral.edu.co](mailto:pangulol@ucentral.edu.co)|Desarrollador| |Giovanni | [vinni9@gmail.com](mailto:vinni9@gmail.com)| Asesor|
+|integrantes| Correo|  Rol|
+|------|---------|----------|
+|George Michael Paez Hernandez|gpaezh@ucentral.edu.co| Desarrollador|
+|Paula Andrea Angulo Landasuri|pangulol@ucentral.edu.co|Desarrollador|
+|Giovanni | vinni9@gmail.com| Asesor|
