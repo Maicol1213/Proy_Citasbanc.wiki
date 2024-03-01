@@ -7,3 +7,6 @@ Editing Proyecto Ingenieria Software 2
 
 | La Guía de Scrum |https://scrumguides.org/download.html | |
 |------|---------|----------|
+||||
+||||
+||||
