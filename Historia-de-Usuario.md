@@ -1,6 +1,7 @@
 
 |Código| **Historias de Usuario** |
 |--------|-------------|
+||Como sistema, deseo implementar la cancelación automática de citas que han quedado sin confirmar durante un periodo de inactividad, establecido en 3 minutos, para liberar los turnos y mejorar la eficiencia operativa.|
 |[HU 01](HU-01)  | Solicitar una Cita |
 ||Como cliente interesado en agendar una cita para recibir un servicio específico, quiero utilizar la plataforma en línea para realizar el proceso de solicitud de cita de manera eficiente y recibir confirmación por correo electrónico.|
 |[HU 02](HU-02)  | Cancelación Automática de Citas por Inactividad| 
