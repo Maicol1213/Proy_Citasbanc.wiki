@@ -10,5 +10,10 @@
 |[HU 04](HU-04)  | Ver Disponibilidad de Servicios |
 | |Como cliente interesado en agendar una cita, deseo verificar fácilmente la disponibilidad de servicios en la plataforma en línea para tomar decisiones informadas sobre la fecha y hora de mi cita. | 
 |[HU 05](HU-05)  |  |
+|[HU 05](HU-06)  |  |
+|[HU 05](HU-07)  |  |
+|[HU 05](HU-08)  |  |
+|[HU 05](HU-09)  |  |
+|[HU 05](HU-10)  |  |
 
 
