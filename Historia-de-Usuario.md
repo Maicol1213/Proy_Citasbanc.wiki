@@ -11,8 +11,8 @@
 | |Como cliente interesado en agendar una cita, deseo verificar fácilmente la disponibilidad de servicios en la plataforma en línea para tomar decisiones informadas sobre la fecha y hora de mi cita. | 
 |[HU 05](HU-05)  |Envío de Confirmación por Correo Electrónico  |
 |  |Como sistema, deseas generar automáticamente una confirmación por correo electrónico al agendar una cita. La confirmación debe incluir detalles esenciales de la cita y acciones a seguir para el cliente.  |
-|[HU 06](HU-06)  |  |
-|  |  |
+|[HU 06](HU-06)  |Como empleado, quieres registrar los servicios proporcionados en la plataforma. Esto incluye iniciar sesión, seleccionar la opción "Registrar Servicio" y completar un formulario con detalles como cliente, servicio y duración.  |
+|  |Registro de Servicios Prestados  |
 |[HU 07](HU-07)  |Generación de Informe de Servicios Más Utilizados  |
 |  |Como administrador del sistema, deseo generar informes que muestren los servicios más utilizados por sede, para tomar decisiones informadas sobre la oferta de servicios en cada ubicación.  |
 |[HU 08](HU-08)  |  |
