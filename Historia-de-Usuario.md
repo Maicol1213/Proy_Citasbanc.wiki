@@ -15,8 +15,8 @@
 |  |Registro de Servicios Prestados  |
 |[HU 07](HU-07)  |Generación de Informe de Servicios Más Utilizados  |
 |  |Como administrador del sistema, deseo generar informes que muestren los servicios más utilizados por sede, para tomar decisiones informadas sobre la oferta de servicios en cada ubicación.  |
-|[HU 08](HU-08)  |  |
-|  |  |
+|[HU 08](HU-08)  |Notificación a Clientes sobre Citas Cerradas  |
+|  |Descripción: Como sistema, quieres enviar automáticamente notificaciones a los clientes cuando una cita ha sido cerrada por el empleado, proporcionando detalles sobre la conclusión de la cita y posibles acciones a seguir.  |
 |[HU 09](HU-09)  |  |
 |  |  |
 |[HU 10](HU-10)  |  |
