@@ -9,19 +9,18 @@
 | | Como cliente que ha solicitado una cita, deseo que el sistema asigne automáticamente un turno disponible basado en mis preferencias de sede, servicio y fecha, y que reciba una notificación con los detalles de la cita. | 
 |[HU 04](HU-04)  | Ver Disponibilidad de Servicios |
 | |Como cliente interesado en agendar una cita, deseo verificar fácilmente la disponibilidad de servicios en la plataforma en línea para tomar decisiones informadas sobre la fecha y hora de mi cita. | 
-|[HU 05](HU-05)  |Envío de Confirmación por Correo Electrónico  |
-|  |Como sistema, deseas generar automáticamente una confirmación por correo electrónico al agendar una cita. La confirmación debe incluir detalles esenciales de la cita y acciones a seguir para el cliente.  |
 |[HU 05](HU-05)  |**Reprogramar una cita** |
 | | |
-|[HU 07](HU-07)  |Como empleado, quieres registrar los servicios proporcionados en la plataforma. Esto incluye iniciar sesión, seleccionar la opción "Registrar Servicio" y completar un formulario con detalles como cliente, servicio y duración.  |
+|[HU 06](HU-06)  |Envío de Confirmación por Correo Electrónico  |
+|  |Como sistema, deseas generar automáticamente una confirmación por correo electrónico al agendar una cita. La confirmación debe incluir detalles esenciales de la cita y acciones a seguir para el cliente.  |
+|[HU 0](HU-07)  |Como empleado, quieres registrar los servicios proporcionados en la plataforma. Esto incluye iniciar sesión, seleccionar la opción "Registrar Servicio" y completar un formulario con detalles como cliente, servicio y duración.  |
 |  |Registro de Servicios Prestados  |
 |[HU 08](HU-08)  |Generación de Informe de Servicios Más Utilizados  |
 |  |Como administrador del sistema, deseo generar informes que muestren los servicios más utilizados por sede, para tomar decisiones informadas sobre la oferta de servicios en cada ubicación.  |
-|[HU 08](HU-08)  |Notificación a Clientes sobre Citas Cerradas  |
+|[HU 09](HU-09)  |Notificación a Clientes sobre Citas Cerradas  |
 |  |Descripción: Como sistema, quieres enviar automáticamente notificaciones a los clientes cuando una cita ha sido cerrada por el empleado, proporcionando detalles sobre la conclusión de la cita y posibles acciones a seguir.  |
-|[HU 09](HU-09)  |Validación de Formatos de Correo y Teléfono  |
+|[HU 10](HU-10)  |Validación de Formatos de Correo y Teléfono  |
 |  |Descripción: Como sistema, quieres aplicar validación de formatos para los campos de correo electrónico y teléfono al agendar una cita, con el fin de garantizar datos precisos y consistentes.  |
-|[HU 10](HU-10)  |  |
-|  |  |
+
 
 
