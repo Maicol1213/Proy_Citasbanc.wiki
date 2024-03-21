@@ -9,7 +9,7 @@
 | | Como cliente que ha solicitado una cita, deseo que el sistema asigne automáticamente un turno disponible basado en mis preferencias de sede, servicio y fecha, y que reciba una notificación con los detalles de la cita. | 
 |[HU 04](HU-04)  | Ver Disponibilidad de Servicios |
 | |Como cliente interesado en agendar una cita, deseo verificar fácilmente la disponibilidad de servicios en la plataforma en línea para tomar decisiones informadas sobre la fecha y hora de mi cita. | 
-|[HU 05](HU-05)  |  |
+|[HU 05](HU-05)  |Envío de Confirmación por Correo Electrónico  |
 |[HU 06](HU-06)  |  |
 |[HU 07](HU-07)  |  |
 |[HU 08](HU-08)  |  |
