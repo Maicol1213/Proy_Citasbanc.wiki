@@ -2,7 +2,7 @@
 
 ||BACKLOG |  |
 |------|---------|----------|
-|| |Prioridad HU  |
+|Id |Nombre |Prioridad HU  |
 |HU-01|Solicitar una Cita| 8|
 |HU-02 |Cancelación Automática de Citas por Inactividad|13|
 |HU-03|Asignación Automática de Citas | |
