@@ -1,1 +1,15 @@
 ![image](https://github.com/Maicol1213/Tabla/assets/159973328/b3a0d720-a73f-42d2-8c4f-0b40fddc384d)
+
+||BACKLOG |  |
+|------|---------|----------|
+|| |Prioridad HU  |
+|HU-01|Solicitar una Cita| 8|
+|HU-02 |Cancelación Automática de Citas por Inactividad|13|
+|HU-03|Asignación Automática de Citas | |
+|HU-04|Ver Disponibilidad de Servicios | |
+|HU-05|Reprogramar una cita | |
+|HU-06|Envío de Confirmación por Correo Electrónico | |
+|HU-07|Registro de Servicios Prestados | |
+|HU-08|Generación de Informe de Servicios Más Utilizados | |
+|HU-09|Notificación a Clientes sobre Citas Cerradas | |
+|HU-10|Validación de Formatos de Correo y Teléfono | |
