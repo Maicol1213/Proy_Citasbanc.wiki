@@ -10,5 +10,6 @@ Análisis
 Diseño UML de la solucion
 
 * [Diseño UML de la solucion](Diseño-UML-de-la-solucion)
-* [Nota](Notas)
+
+
 * [Backlog](backog)
