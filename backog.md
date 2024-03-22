@@ -1,7 +1,7 @@
 ![image](https://github.com/Maicol1213/Tabla/assets/159973328/b3a0d720-a73f-42d2-8c4f-0b40fddc384d)
 
-||BACKLOG |  |
-|------|---------|----------|
+| |BACKLOG |  |   |    |   |   |  |
+|------|---------|----------|---|----|----|----|
 |Prioridad | Id  | Historia   | PHU | Sprint1 | Sprint2 | Sprint3 |
 | 1 |HU-01|Solicitar una Cita| 8|  |    |   |
 | 2 |HU-02 |Cancelación Automática de Citas por Inactividad|13| |   |  |
