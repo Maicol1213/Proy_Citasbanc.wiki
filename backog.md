@@ -6,11 +6,11 @@
 | 1 |HU-01|Solicitar una Cita| 8|  |    |   |
 | 2 |HU-02 |Cancelación Automática de Citas por Inactividad|13| |   |  |
 |3  |HU-03|Asignación Automática de Citas | | |  |   |
-| |HU-04|Ver Disponibilidad de Servicios | | |  |  |  
-| |HU-05|Reprogramar una cita | | |  |  |
-|  |HU-06|Envío de Confirmación por Correo Electrónico | | |  |  |
-| |HU-07|Registro de Servicios Prestados | |  |   | |
-| |HU-08|Generación de Informe de Servicios Más Utilizados | | |  |
-|  |HU-09|Notificación a Clientes sobre Citas Cerradas | |  |  |  |
-|  |HU-10|Validación de Formatos de Correo y Teléfono | |   |  | |
+|4 |HU-04|Ver Disponibilidad de Servicios | | |  |  |  
+|5 |HU-05|Reprogramar una cita | | |  |  |
+|6  |HU-06|Envío de Confirmación por Correo Electrónico | | |  |  |
+|7 |HU-07|Registro de Servicios Prestados | |  |   | |
+|8 |HU-08|Generación de Informe de Servicios Más Utilizados | | |  |
+|9  |HU-09|Notificación a Clientes sobre Citas Cerradas | |  |  |  |
+|10  |HU-10|Validación de Formatos de Correo y Teléfono | |   |  | |
 
