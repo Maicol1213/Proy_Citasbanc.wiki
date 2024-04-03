@@ -9,7 +9,7 @@
 |4 |HU-04|Ver Disponibilidad de Servicios |3 | |  |  |  
 |5 |HU-05|Reprogramar una cita |8 | |  |  |
 |6  |HU-06|Envío de Confirmación por Correo Electrónico | 3| |  |  |
-|7 |HU-07|Registro de Servicios Prestados |3 |  |   | |
+|7 |HU-07|Registro de Servicios Prestados |5 |  |   | |
 |8 |HU-08|Generación de Informe de Servicios Más Utilizados |3 | |  |
 |9  |HU-09|Notificación a Clientes sobre Citas Cerradas |3 |  |  |  |
 |10  |HU-10|Validación de Formatos de Correo y Teléfono |3 |   |  | |
