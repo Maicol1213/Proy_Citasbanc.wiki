@@ -13,4 +13,6 @@
 |8 |HU-08|Generación de Informe de Servicios Más Utilizados |3 | |  |
 |9  |HU-09|Notificación a Clientes sobre Citas Cerradas |3 |  |  |  |
 |10  |HU-10|Validación de Formatos de Correo y Teléfono |3 |   |  | |
+|10  |HU-11|Lista de citas del Dia | | x  |  | |
+
 
