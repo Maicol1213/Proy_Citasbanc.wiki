@@ -21,6 +21,7 @@
 |  |Descripción: Como sistema, quieres enviar automáticamente notificaciones a los clientes cuando una cita ha sido cerrada por el empleado, proporcionando detalles sobre la conclusión de la cita y posibles acciones a seguir.  |
 |[HU 10](HU-10)  |**Validación de Formatos de Correo y Teléfono**  |
 |  |Descripción: Como sistema, quieres aplicar validación de formatos para los campos de correo electrónico y teléfono al agendar una cita, con el fin de garantizar datos precisos y consistentes.  |
-
+|[HU 11](HU-11)  |**Listar citas del dia**  |
+|  |  |
 
 
