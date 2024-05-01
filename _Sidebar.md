@@ -18,4 +18,7 @@ Diseño UML de la solucion
 **Daily**
 
 * [Daily Sprint-1](Sprint-1)
+**Daily **
+
+* [Daily Sprint-2](Sprint-2)
 ----
