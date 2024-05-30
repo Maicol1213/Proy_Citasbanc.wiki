@@ -9,5 +9,5 @@
 |7|21/05/2024|[Daily #7.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15493164/Daily.7.pdf)|
 |8|23/05/2024|[Daily #8.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15493285/Daily.8.pdf)|
 |9|25/05/2024|[Daily #9.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15493398/Daily.9.pdf)|
-|10|27/05/2024| |
+|10|27/05/2024|[Daily #10.docx.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15493453/Daily.10.docx.pdf)|
 |11|00/05/2024| |
