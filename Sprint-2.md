@@ -5,4 +5,9 @@
 |3|7/05/2024|[Daily #3.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15490317/Daily.3.pdf)|
 |4|10/05/2024|[Daily #4.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15490407/Daily.4.pdf)|
 |5|14/05/2024|[Daily #5.pdf](https://github.com/Maicol1213/Proy_Citasbanc/files/15490410/Daily.5.pdf)|
-|6|17/05/2024| |
+|6|19/05/2024| |
+|6|21/05/2024| |
+|6|23/05/2024| |
+|6|25/05/2024| |
+|6|27/05/2024| |
+|6|00/05/2024| |
