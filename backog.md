@@ -4,7 +4,7 @@
 |------|---------|----------|---|----|----|----|
 |Prioridad | Id  | Historia   | PHU | Sprint1 | Sprint2 | Sprint3 || 
 | 1 |HU-01|Solicitar una Cita| 8| x |    |   |
-|2  |HU-11|Lista de citas del dia | | x  |  | |
+|2  |HU-11|Lista de citas del dia |5 | x  |  | |
 |3  |HU-02 |Cancelación Automática de Citas por Inactividad|13| |   |  |
 |4  |HU-03|Asignación Automática de Citas |8 | |  |   |
 |5 |HU-04|Ver Disponibilidad de Servicios |3 | |  |  |  
